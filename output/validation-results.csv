@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (184-row Task 02 output),Process all 184 rows; calculate per-sensor 3-reading averages; alert only when average reaches 400 W or 450 W.,"184 readings; 184 rolling-average output rows; 5 rolling-average alerts (warning=4, critical=1); 0 data-quality alerts.",PASS,T01-normal-run.txt
+T02,Below-threshold rolling average (300 W),No high-power alert when 3-reading rolling average is below 400 W.,final rolling average=300.00 W; power alerts=0.,PASS,T02-below-threshold.txt
+T03,Threshold boundary values (400 W and 450 W),400 W average => WARNING; 450 W average => CRITICAL.,TEST-400=['WARNING']; TEST-450=['CRITICAL'].,PASS,T03-threshold-boundaries.txt
+T04,Missing measurement value,Retain missing watts/voltage; create data-quality warning; do not impute or calculate a 3-valid-reading average.,data-quality alerts=1; observed missing fields=watts|voltage; rolling average remains blank=True.,PASS,T04-missing-value.txt
+T05,Constraint violation (negative watts),Reject negative watts with a clear validation error.,Rejected: watts must be non-negative.,PASS,T05-negative-watts.txt
+T06,Empty input,Reject empty input with “Input contains no readings.”,Rejected: Input contains no readings.,PASS,T06-empty-input.txt

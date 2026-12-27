@@ -1,0 +1,6 @@
+Validation cases: 6
+Passed: 6
+Failed: 0
+Baseline readings: 184
+Baseline rolling-average alerts: 5
+Baseline data-quality alerts: 0

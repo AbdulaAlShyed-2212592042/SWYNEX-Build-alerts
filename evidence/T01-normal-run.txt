@@ -1,0 +1,4 @@
+T01 — Normal input (184-row Task 02 output)
+Expected: Process all 184 rows; calculate per-sensor 3-reading averages; alert only when average reaches 400 W or 450 W.
+Observed: 184 readings; 184 rolling-average output rows; 5 rolling-average alerts (warning=4, critical=1); 0 data-quality alerts.
+Result: PASS

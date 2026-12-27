@@ -1,0 +1,4 @@
+T02 — Below-threshold rolling average (300 W)
+Expected: No high-power alert when 3-reading rolling average is below 400 W.
+Observed: final rolling average=300.00 W; power alerts=0.
+Result: PASS

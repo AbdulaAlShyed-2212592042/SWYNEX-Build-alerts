@@ -1,0 +1,7 @@
+metric,value,definition
+readings_processed,184,Total rows processed from Task 02 output
+rolling_window,3,Per-sensor readings in each rolling average
+warning_rolling_average_alerts,4,3-reading average >=400 W and <450 W
+critical_rolling_average_alerts,1,3-reading average >=450 W
+total_rolling_average_alerts,5,Warning plus critical rolling-average alert events
+data_quality_alerts,0,Missing watts/voltage or inherited quality_flag=MISSING

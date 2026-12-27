@@ -1,0 +1,4 @@
+T04 — Missing measurement value
+Expected: Retain missing watts/voltage; create data-quality warning; do not impute or calculate a 3-valid-reading average.
+Observed: data-quality alerts=1; observed missing fields=watts|voltage; rolling average remains blank=True.
+Result: PASS

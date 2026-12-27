@@ -1,0 +1,4 @@
+T03 — Threshold boundary values (400 W and 450 W)
+Expected: 400 W average => WARNING; 450 W average => CRITICAL.
+Observed: TEST-400=['WARNING']; TEST-450=['CRITICAL'].
+Result: PASS

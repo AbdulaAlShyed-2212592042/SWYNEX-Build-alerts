@@ -1,0 +1,6 @@
+timestamp,sensor_id,alert_type,severity,observed_value,threshold,rolling_avg_watts_3,message,source_row
+2026-01-04T08:00:00Z,SENSOR-001,HIGH_POWER_ROLLING_AVERAGE,WARNING,445.67,>=400 W rolling average,445.67,3-reading rolling average reached the warning demonstration threshold.,73
+2026-01-04T17:00:00Z,SENSOR-002,HIGH_POWER_ROLLING_AVERAGE,WARNING,406.67,>=400 W rolling average,406.67,3-reading rolling average reached the warning demonstration threshold.,82
+2026-01-05T01:00:00Z,SENSOR-002,HIGH_POWER_ROLLING_AVERAGE,WARNING,430.67,>=400 W rolling average,430.67,3-reading rolling average reached the warning demonstration threshold.,90
+2026-01-05T09:00:00Z,SENSOR-002,HIGH_POWER_ROLLING_AVERAGE,CRITICAL,455.67,>=450 W rolling average,455.67,3-reading rolling average reached the critical demonstration threshold.,98
+2026-01-02T07:00:00Z,SENSOR-008,HIGH_POWER_ROLLING_AVERAGE,WARNING,429.33,>=400 W rolling average,429.33,3-reading rolling average reached the warning demonstration threshold.,24

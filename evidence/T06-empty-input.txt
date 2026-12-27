@@ -1,0 +1,4 @@
+T06 — Empty input
+Expected: Reject empty input with “Input contains no readings.”
+Observed: Rejected: Input contains no readings.
+Result: PASS

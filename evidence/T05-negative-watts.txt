@@ -1,0 +1,4 @@
+T05 — Constraint violation (negative watts)
+Expected: Reject negative watts with a clear validation error.
+Observed: Rejected: watts must be non-negative.
+Result: PASS
